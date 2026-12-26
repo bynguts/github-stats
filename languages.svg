@@ -89,49 +89,49 @@ li:nth-child(n+8) .octicon { fill: #4a1515 !important; }
 <span class="progress">
 <span style="
   background-color: #3178c6; 
-  width: 42.122%;
+  width: 42.041%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
-  width: 16.309%;
+  width: 16.296%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 12.264%;
+  width: 12.436%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 7.195%;
+  width: 7.168%;
 " class="progress-item"></span><span style="
   background-color: #00B4AB; 
-  width: 6.398%;
+  width: 6.374%;
 " class="progress-item"></span><span style="
   background-color: #41b883; 
-  width: 4.585%;
+  width: 4.568%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 3.639%;
+  width: 3.626%;
 " class="progress-item"></span><span style="
   background-color: #ff3e00; 
-  width: 2.500%;
+  width: 2.491%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 1.696%;
-" class="progress-item"></span><span style="
-  background-color: #4F5D95; 
-  width: 0.885%;
+  width: 1.689%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 0.859%;
+  width: 0.887%;
+" class="progress-item"></span><span style="
+  background-color: #4F5D95; 
+  width: 0.881%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.531%;
+  width: 0.529%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 0.531%;
+  width: 0.529%;
 " class="progress-item"></span><span style="
   background-color: #F05138; 
-  width: 0.138%;
+  width: 0.137%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
-  width: 0.102%;
+  width: 0.101%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
   width: 0.082%;
@@ -149,7 +149,7 @@ li:nth-child(n+8) .octicon { fill: #4a1515 !important; }
   width: 0.015%;
 " class="progress-item"></span><span style="
   background-color: #427819; 
-  width: 0.014%;
+  width: 0.013%;
 " class="progress-item"></span><span style="
   background-color: #C1F12E; 
   width: 0.010%;
@@ -185,7 +185,7 @@ li:nth-child(n+8) .octicon { fill: #4a1515 !important; }
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">42.12%</span>
+  <span class="percent">42.04%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -201,7 +201,7 @@ li:nth-child(n+8) .octicon { fill: #4a1515 !important; }
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Go</span>
-  <span class="percent">16.31%</span>
+  <span class="percent">16.30%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -217,7 +217,7 @@ li:nth-child(n+8) .octicon { fill: #4a1515 !important; }
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">12.26%</span>
+  <span class="percent">12.44%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -233,7 +233,7 @@ li:nth-child(n+8) .octicon { fill: #4a1515 !important; }
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">7.20%</span>
+  <span class="percent">7.17%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
@@ -249,7 +249,7 @@ li:nth-child(n+8) .octicon { fill: #4a1515 !important; }
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Dart</span>
-  <span class="percent">6.40%</span>
+  <span class="percent">6.37%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
@@ -265,7 +265,7 @@ li:nth-child(n+8) .octicon { fill: #4a1515 !important; }
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Vue</span>
-  <span class="percent">4.59%</span>
+  <span class="percent">4.57%</span>
 </li>
 <li style="animation-delay: 1050ms;">
   <svg 
@@ -281,7 +281,7 @@ li:nth-child(n+8) .octicon { fill: #4a1515 !important; }
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">HTML</span>
-  <span class="percent">3.64%</span>
+  <span class="percent">3.63%</span>
 </li>
 <li style="animation-delay: 1200ms;">
   <svg 
@@ -297,7 +297,7 @@ li:nth-child(n+8) .octicon { fill: #4a1515 !important; }
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Svelte</span>
-  <span class="percent">2.50%</span>
+  <span class="percent">2.49%</span>
 </li>
 <li style="animation-delay: 1350ms;">
   <svg 
@@ -313,9 +313,25 @@ li:nth-child(n+8) .octicon { fill: #4a1515 !important; }
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">CSS</span>
-  <span class="percent">1.70%</span>
+  <span class="percent">1.69%</span>
 </li>
 <li style="animation-delay: 1500ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #dea584;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">Rust</span>
+  <span class="percent">0.89%</span>
+</li>
+<li style="animation-delay: 1650ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -330,22 +346,6 @@ li:nth-child(n+8) .octicon { fill: #4a1515 !important; }
   ></path></svg>
   <span class="lang">PHP</span>
   <span class="percent">0.88%</span>
-</li>
-<li style="animation-delay: 1650ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
-      style="fill: #dea584;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">Rust</span>
-  <span class="percent">0.86%</span>
 </li>
 <li style="animation-delay: 1800ms;">
   <svg 
